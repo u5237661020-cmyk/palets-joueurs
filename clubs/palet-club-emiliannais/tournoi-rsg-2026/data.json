@@ -11,20 +11,20 @@
   "finalProgress": null,
   "rulesText": "🏁 RÈGLEMENT DU TOURNOI\n\n• Chaque doublette joue les parties prévues en phase qualificative.\n• Une victoire rapporte 1 victoire au classement ; les départages se font selon le critère choisi dans la configuration.\n• Les points marqués et encaissés servent au goal-average si nécessaire.\n• En cas de phase finale, les équipes qualifiées disputent les demi-finales / finale ou finale directe selon le format retenu.\n• Si les matchs de classement sont activés, ils déterminent les places 5/6, 7/8, etc.\n• Tout score saisi et publié devient visible dans l'application joueurs.\n\nMerci de respecter le fair-play, les adversaires et les bénévoles. Bon tournoi à toutes et à tous !",
   "notificationLogo": "",
-  "updatedAt": "2026-12-21T22:19:18.953Z",
-  "version": 1797891558953,
+  "updatedAt": "2026-12-21T22:19:32.133Z",
+  "version": 1797891572133,
   "standings": [
     {
       "rank": 1,
       "id": 2,
       "name": "jp",
-      "wins": 2,
+      "wins": 3,
       "draws": 0,
       "losses": 0,
-      "pour": 26,
-      "contre": 5,
-      "played": 2,
-      "ga": 21
+      "pour": 39,
+      "contre": 14,
+      "played": 3,
+      "ga": 25
     },
     {
       "rank": 2,
@@ -32,11 +32,11 @@
       "name": "zz",
       "wins": 1,
       "draws": 0,
-      "losses": 1,
-      "pour": 22,
-      "contre": 21,
-      "played": 2,
-      "ga": 1
+      "losses": 2,
+      "pour": 31,
+      "contre": 34,
+      "played": 3,
+      "ga": -3
     },
     {
       "rank": 3,
@@ -70,8 +70,8 @@
       "planche": 1,
       "t1": "jp",
       "t2": "zz",
-      "score1": "",
-      "score2": ""
+      "score1": "13",
+      "score2": "9"
     },
     {
       "round": 3,
@@ -91,8 +91,8 @@
       "planche": 1,
       "t1": "jp",
       "t2": "zz",
-      "score1": "",
-      "score2": ""
+      "score1": "13",
+      "score2": "9"
     },
     {
       "round": 3,
