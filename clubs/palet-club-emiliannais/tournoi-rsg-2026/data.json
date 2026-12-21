@@ -11,8 +11,8 @@
   "finalProgress": null,
   "rulesText": "🏁 RÈGLEMENT DU TOURNOI\n\n• Chaque doublette joue les parties prévues en phase qualificative.\n• Une victoire rapporte 1 victoire au classement ; les départages se font selon le critère choisi dans la configuration.\n• Les points marqués et encaissés servent au goal-average si nécessaire.\n• En cas de phase finale, les équipes qualifiées disputent les demi-finales / finale ou finale directe selon le format retenu.\n• Si les matchs de classement sont activés, ils déterminent les places 5/6, 7/8, etc.\n• Tout score saisi et publié devient visible dans l'application joueurs.\n\nMerci de respecter le fair-play, les adversaires et les bénévoles. Bon tournoi à toutes et à tous !",
   "notificationLogo": "",
-  "updatedAt": "2026-12-21T22:05:13.972Z",
-  "version": 1797890713972,
+  "updatedAt": "2026-12-21T22:06:22.122Z",
+  "version": 1797890782122,
   "standings": [
     {
       "rank": 1,
@@ -40,8 +40,8 @@
     },
     {
       "rank": 3,
-      "id": 1,
-      "name": "vv",
+      "id": 3,
+      "name": "jp",
       "wins": 1,
       "draws": 0,
       "losses": 0,
@@ -52,8 +52,8 @@
     },
     {
       "rank": 4,
-      "id": 2,
-      "name": "jc",
+      "id": 1,
+      "name": "vv",
       "wins": 0,
       "draws": 0,
       "losses": 1,
@@ -64,8 +64,8 @@
     },
     {
       "rank": 5,
-      "id": 3,
-      "name": "jp",
+      "id": 5,
+      "name": "keke l",
       "wins": 0,
       "draws": 0,
       "losses": 1,
@@ -76,8 +76,8 @@
     },
     {
       "rank": 6,
-      "id": 5,
-      "name": "keke l",
+      "id": 2,
+      "name": "jc",
       "wins": 0,
       "draws": 0,
       "losses": 1,
@@ -93,7 +93,7 @@
       "roundLabel": "Partie 1",
       "planche": 1,
       "t1": "roro",
-      "t2": "keke l",
+      "t2": "jc",
       "score1": "13",
       "score2": "1"
     },
@@ -101,8 +101,8 @@
       "round": 1,
       "roundLabel": "Partie 1",
       "planche": 2,
-      "t1": "vv",
-      "t2": "jc",
+      "t1": "jp",
+      "t2": "vv",
       "score1": "13",
       "score2": "5"
     },
@@ -111,7 +111,7 @@
       "roundLabel": "Partie 1",
       "planche": 3,
       "t1": "nico",
-      "t2": "jp",
+      "t2": "keke l",
       "score1": "13",
       "score2": "2"
     }
@@ -123,7 +123,7 @@
       "roundLabel": "Partie 1",
       "planche": 1,
       "t1": "roro",
-      "t2": "keke l",
+      "t2": "jc",
       "score1": "13",
       "score2": "1"
     },
@@ -131,8 +131,8 @@
       "round": 1,
       "roundLabel": "Partie 1",
       "planche": 2,
-      "t1": "vv",
-      "t2": "jc",
+      "t1": "jp",
+      "t2": "vv",
       "score1": "13",
       "score2": "5"
     },
@@ -141,7 +141,7 @@
       "roundLabel": "Partie 1",
       "planche": 3,
       "t1": "nico",
-      "t2": "jp",
+      "t2": "keke l",
       "score1": "13",
       "score2": "2"
     }
