@@ -1,18 +1,18 @@
 {
   "tournoi": "Tournoi de Palets",
   "date": "",
-  "round": 4,
+  "round": 5,
   "totalRounds": 7,
   "phase": "qualifying",
-  "phaseLabel": "Partie 4",
+  "phaseLabel": "Partie 5",
   "finalComplete": false,
   "headerRoundLabel": "PARTIE",
-  "headerRoundValue": "4/8",
+  "headerRoundValue": "5/8",
   "finalProgress": null,
   "rulesText": "🏁 RÈGLEMENT DU TOURNOI\n\n• Chaque doublette joue les parties prévues en phase qualificative.\n• Une victoire rapporte 1 victoire au classement ; les départages se font selon le critère choisi dans la configuration.\n• Les points marqués et encaissés servent au goal-average si nécessaire.\n• En cas de phase finale, les équipes qualifiées disputent les demi-finales / finale ou finale directe selon le format retenu.\n• Si les matchs de classement sont activés, ils déterminent les places 5/6, 7/8, etc.\n• Tout score saisi et publié devient visible dans l'application joueurs.\n\nMerci de respecter le fair-play, les adversaires et les bénévoles. Bon tournoi à toutes et à tous !",
   "notificationLogo": "",
-  "updatedAt": "2026-12-22T15:45:13.132Z",
-  "version": 1797954313132,
+  "updatedAt": "2026-12-22T15:45:20.232Z",
+  "version": 1797954320232,
   "standings": [
     {
       "rank": 1,
@@ -64,6 +64,18 @@
     },
     {
       "rank": 5,
+      "id": 4,
+      "name": "aa",
+      "wins": 2,
+      "draws": 0,
+      "losses": 2,
+      "pour": 33,
+      "contre": 35,
+      "played": 4,
+      "ga": -2
+    },
+    {
+      "rank": 6,
       "id": 3,
       "name": "qq",
       "wins": 2,
@@ -73,18 +85,6 @@
       "contre": 40,
       "played": 4,
       "ga": -5
-    },
-    {
-      "rank": 6,
-      "id": 4,
-      "name": "aa",
-      "wins": 1,
-      "draws": 0,
-      "losses": 2,
-      "pour": 20,
-      "contre": 34,
-      "played": 3,
-      "ga": -14
     },
     {
       "rank": 7,
@@ -104,51 +104,14 @@
       "name": "ll",
       "wins": 0,
       "draws": 0,
-      "losses": 3,
-      "pour": 9,
-      "contre": 39,
-      "played": 3,
-      "ga": -30
+      "losses": 4,
+      "pour": 10,
+      "contre": 52,
+      "played": 4,
+      "ga": -42
     }
   ],
-  "currentMatches": [
-    {
-      "round": 4,
-      "roundLabel": "Partie 4",
-      "planche": 1,
-      "t1": "tt",
-      "t2": "ss",
-      "score1": "13",
-      "score2": "7"
-    },
-    {
-      "round": 4,
-      "roundLabel": "Partie 4",
-      "planche": 2,
-      "t1": "ff",
-      "t2": "qq",
-      "score1": "13",
-      "score2": "2"
-    },
-    {
-      "round": 4,
-      "roundLabel": "Partie 4",
-      "planche": 3,
-      "t1": "nn",
-      "t2": "ww",
-      "score1": "13",
-      "score2": "8"
-    },
-    {
-      "round": 4,
-      "roundLabel": "Partie 4",
-      "planche": 4,
-      "t1": "aa",
-      "t2": "ll",
-      "score1": "",
-      "score2": ""
-    }
-  ],
+  "currentMatches": [],
   "nextMatches": [],
   "history": [
     {
@@ -184,8 +147,8 @@
       "planche": 4,
       "t1": "aa",
       "t2": "ll",
-      "score1": "",
-      "score2": ""
+      "score1": "13",
+      "score2": "1"
     },
     {
       "round": 3,
