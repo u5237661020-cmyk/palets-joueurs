@@ -11,44 +11,44 @@
   "finalProgress": null,
   "rulesText": "🏁 RÈGLEMENT DU TOURNOI\n\n• Chaque doublette joue les parties prévues en phase qualificative.\n• Une victoire rapporte 1 victoire au classement ; les départages se font selon le critère choisi dans la configuration.\n• Les points marqués et encaissés servent au goal-average si nécessaire.\n• En cas de phase finale, les équipes qualifiées disputent les demi-finales / finale ou finale directe selon le format retenu.\n• Si les matchs de classement sont activés, ils déterminent les places 5/6, 7/8, etc.\n• Tout score saisi et publié devient visible dans l'application joueurs.\n\nMerci de respecter le fair-play, les adversaires et les bénévoles. Bon tournoi à toutes et à tous !",
   "notificationLogo": "",
-  "updatedAt": "2026-12-22T15:44:34.375Z",
-  "version": 1797954274375,
+  "updatedAt": "2026-12-22T15:45:07.445Z",
+  "version": 1797954307445,
   "standings": [
     {
       "rank": 1,
       "id": 5,
       "name": "tt",
-      "wins": 3,
+      "wins": 4,
       "draws": 0,
       "losses": 0,
-      "pour": 39,
-      "contre": 15,
-      "played": 3,
-      "ga": 24
+      "pour": 52,
+      "contre": 22,
+      "played": 4,
+      "ga": 30
     },
     {
       "rank": 2,
+      "id": 1,
+      "name": "ff",
+      "wins": 3,
+      "draws": 0,
+      "losses": 1,
+      "pour": 42,
+      "contre": 18,
+      "played": 4,
+      "ga": 24
+    },
+    {
+      "rank": 3,
       "id": 2,
       "name": "ss",
       "wins": 2,
       "draws": 0,
-      "losses": 1,
-      "pour": 33,
-      "contre": 18,
-      "played": 3,
-      "ga": 15
-    },
-    {
-      "rank": 3,
-      "id": 1,
-      "name": "ff",
-      "wins": 2,
-      "draws": 0,
-      "losses": 1,
-      "pour": 29,
-      "contre": 16,
-      "played": 3,
-      "ga": 13
+      "losses": 2,
+      "pour": 40,
+      "contre": 31,
+      "played": 4,
+      "ga": 9
     },
     {
       "rank": 4,
@@ -56,11 +56,11 @@
       "name": "qq",
       "wins": 2,
       "draws": 0,
-      "losses": 1,
-      "pour": 33,
-      "contre": 27,
-      "played": 3,
-      "ga": 6
+      "losses": 2,
+      "pour": 35,
+      "contre": 40,
+      "played": 4,
+      "ga": -5
     },
     {
       "rank": 5,
@@ -118,8 +118,8 @@
       "planche": 1,
       "t1": "tt",
       "t2": "ss",
-      "score1": "",
-      "score2": ""
+      "score1": "13",
+      "score2": "7"
     },
     {
       "round": 4,
@@ -127,8 +127,8 @@
       "planche": 2,
       "t1": "ff",
       "t2": "qq",
-      "score1": "",
-      "score2": ""
+      "score1": "13",
+      "score2": "2"
     },
     {
       "round": 4,
@@ -157,8 +157,8 @@
       "planche": 1,
       "t1": "tt",
       "t2": "ss",
-      "score1": "",
-      "score2": ""
+      "score1": "13",
+      "score2": "7"
     },
     {
       "round": 4,
@@ -166,8 +166,8 @@
       "planche": 2,
       "t1": "ff",
       "t2": "qq",
-      "score1": "",
-      "score2": ""
+      "score1": "13",
+      "score2": "2"
     },
     {
       "round": 4,
