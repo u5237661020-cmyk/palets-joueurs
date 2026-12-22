@@ -11,8 +11,8 @@
   "finalProgress": null,
   "rulesText": "🏁 RÈGLEMENT DU TOURNOI\n\n• Chaque doublette joue les parties prévues en phase qualificative.\n• Une victoire rapporte 1 victoire au classement ; les départages se font selon le critère choisi dans la configuration.\n• Les points marqués et encaissés servent au goal-average si nécessaire.\n• En cas de phase finale, les équipes qualifiées disputent les demi-finales / finale ou finale directe selon le format retenu.\n• Si les matchs de classement sont activés, ils déterminent les places 5/6, 7/8, etc.\n• Tout score saisi et publié devient visible dans l'application joueurs.\n\nMerci de respecter le fair-play, les adversaires et les bénévoles. Bon tournoi à toutes et à tous !",
   "notificationLogo": "",
-  "updatedAt": "2026-12-22T15:42:44.776Z",
-  "version": 1797954164776,
+  "updatedAt": "2026-12-22T15:42:54.788Z",
+  "version": 1797954174788,
   "standings": [
     {
       "rank": 1,
@@ -30,28 +30,16 @@
       "rank": 2,
       "id": 3,
       "name": "qq",
-      "wins": 1,
+      "wins": 2,
       "draws": 0,
       "losses": 0,
-      "pour": 13,
-      "contre": 7,
-      "played": 1,
-      "ga": 6
+      "pour": 26,
+      "contre": 14,
+      "played": 2,
+      "ga": 12
     },
     {
       "rank": 3,
-      "id": 4,
-      "name": "aa",
-      "wins": 1,
-      "draws": 0,
-      "losses": 0,
-      "pour": 13,
-      "contre": 8,
-      "played": 1,
-      "ga": 5
-    },
-    {
-      "rank": 4,
       "id": 2,
       "name": "ss",
       "wins": 1,
@@ -63,31 +51,31 @@
       "ga": 4
     },
     {
-      "rank": 5,
+      "rank": 4,
       "id": 7,
       "name": "ww",
-      "wins": 0,
+      "wins": 1,
       "draws": 0,
       "losses": 1,
-      "pour": 8,
-      "contre": 13,
-      "played": 1,
-      "ga": -5
+      "pour": 21,
+      "contre": 21,
+      "played": 2,
+      "ga": 0
+    },
+    {
+      "rank": 5,
+      "id": 4,
+      "name": "aa",
+      "wins": 1,
+      "draws": 0,
+      "losses": 1,
+      "pour": 20,
+      "contre": 21,
+      "played": 2,
+      "ga": -1
     },
     {
       "rank": 6,
-      "id": 8,
-      "name": "nn",
-      "wins": 0,
-      "draws": 0,
-      "losses": 1,
-      "pour": 7,
-      "contre": 13,
-      "played": 1,
-      "ga": -6
-    },
-    {
-      "rank": 7,
       "id": 1,
       "name": "ff",
       "wins": 0,
@@ -97,6 +85,18 @@
       "contre": 13,
       "played": 1,
       "ga": -10
+    },
+    {
+      "rank": 7,
+      "id": 8,
+      "name": "nn",
+      "wins": 0,
+      "draws": 0,
+      "losses": 2,
+      "pour": 15,
+      "contre": 26,
+      "played": 2,
+      "ga": -11
     },
     {
       "rank": 8,
@@ -127,8 +127,8 @@
       "planche": 2,
       "t1": "qq",
       "t2": "aa",
-      "score1": "",
-      "score2": ""
+      "score1": "13",
+      "score2": "7"
     },
     {
       "round": 2,
@@ -136,8 +136,8 @@
       "planche": 3,
       "t1": "ww",
       "t2": "nn",
-      "score1": "",
-      "score2": ""
+      "score1": "13",
+      "score2": "8"
     },
     {
       "round": 2,
@@ -166,8 +166,8 @@
       "planche": 2,
       "t1": "qq",
       "t2": "aa",
-      "score1": "",
-      "score2": ""
+      "score1": "13",
+      "score2": "7"
     },
     {
       "round": 2,
@@ -175,8 +175,8 @@
       "planche": 3,
       "t1": "ww",
       "t2": "nn",
-      "score1": "",
-      "score2": ""
+      "score1": "13",
+      "score2": "8"
     },
     {
       "round": 2,
