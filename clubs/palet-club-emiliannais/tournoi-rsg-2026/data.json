@@ -11,68 +11,68 @@
   "finalProgress": null,
   "rulesText": "🏁 RÈGLEMENT DU TOURNOI\n\n• Chaque doublette joue les parties prévues en phase qualificative.\n• Une victoire rapporte 1 victoire au classement ; les départages se font selon le critère choisi dans la configuration.\n• Les points marqués et encaissés servent au goal-average si nécessaire.\n• En cas de phase finale, les équipes qualifiées disputent les demi-finales / finale ou finale directe selon le format retenu.\n• Si les matchs de classement sont activés, ils déterminent les places 5/6, 7/8, etc.\n• Tout score saisi et publié devient visible dans l'application joueurs.\n\nMerci de respecter le fair-play, les adversaires et les bénévoles. Bon tournoi à toutes et à tous !",
   "notificationLogo": "",
-  "updatedAt": "2026-12-22T15:43:22.552Z",
-  "version": 1797954202552,
+  "updatedAt": "2026-12-22T15:44:23.528Z",
+  "version": 1797954263528,
   "standings": [
     {
       "rank": 1,
       "id": 5,
       "name": "tt",
-      "wins": 2,
+      "wins": 3,
       "draws": 0,
       "losses": 0,
-      "pour": 26,
-      "contre": 8,
-      "played": 2,
-      "ga": 18
+      "pour": 39,
+      "contre": 15,
+      "played": 3,
+      "ga": 24
     },
     {
       "rank": 2,
+      "id": 2,
+      "name": "ss",
+      "wins": 2,
+      "draws": 0,
+      "losses": 1,
+      "pour": 33,
+      "contre": 18,
+      "played": 3,
+      "ga": 15
+    },
+    {
+      "rank": 3,
+      "id": 1,
+      "name": "ff",
+      "wins": 2,
+      "draws": 0,
+      "losses": 1,
+      "pour": 29,
+      "contre": 16,
+      "played": 3,
+      "ga": 13
+    },
+    {
+      "rank": 4,
       "id": 3,
       "name": "qq",
       "wins": 2,
       "draws": 0,
-      "losses": 0,
-      "pour": 26,
-      "contre": 14,
-      "played": 2,
-      "ga": 12
-    },
-    {
-      "rank": 3,
-      "id": 2,
-      "name": "ss",
-      "wins": 1,
-      "draws": 0,
       "losses": 1,
-      "pour": 20,
-      "contre": 16,
-      "played": 2,
-      "ga": 4
+      "pour": 33,
+      "contre": 27,
+      "played": 3,
+      "ga": 6
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": 7,
       "name": "ww",
       "wins": 1,
       "draws": 0,
-      "losses": 1,
-      "pour": 21,
-      "contre": 21,
-      "played": 2,
-      "ga": 0
-    },
-    {
-      "rank": 5,
-      "id": 1,
-      "name": "ff",
-      "wins": 1,
-      "draws": 0,
-      "losses": 1,
-      "pour": 16,
-      "contre": 16,
-      "played": 2,
-      "ga": 0
+      "losses": 2,
+      "pour": 23,
+      "contre": 34,
+      "played": 3,
+      "ga": -11
     },
     {
       "rank": 6,
@@ -80,11 +80,11 @@
       "name": "aa",
       "wins": 1,
       "draws": 0,
-      "losses": 1,
+      "losses": 2,
       "pour": 20,
-      "contre": 21,
-      "played": 2,
-      "ga": -1
+      "contre": 34,
+      "played": 3,
+      "ga": -14
     },
     {
       "rank": 7,
@@ -118,8 +118,8 @@
       "planche": 1,
       "t1": "tt",
       "t2": "qq",
-      "score1": "",
-      "score2": ""
+      "score1": "13",
+      "score2": "7"
     },
     {
       "round": 3,
@@ -127,8 +127,8 @@
       "planche": 2,
       "t1": "ss",
       "t2": "ww",
-      "score1": "",
-      "score2": ""
+      "score1": "13",
+      "score2": "2"
     },
     {
       "round": 3,
@@ -136,8 +136,8 @@
       "planche": 3,
       "t1": "ff",
       "t2": "aa",
-      "score1": "",
-      "score2": ""
+      "score1": "13",
+      "score2": "0"
     },
     {
       "round": 3,
@@ -157,8 +157,8 @@
       "planche": 1,
       "t1": "tt",
       "t2": "qq",
-      "score1": "",
-      "score2": ""
+      "score1": "13",
+      "score2": "7"
     },
     {
       "round": 3,
@@ -166,8 +166,8 @@
       "planche": 2,
       "t1": "ss",
       "t2": "ww",
-      "score1": "",
-      "score2": ""
+      "score1": "13",
+      "score2": "2"
     },
     {
       "round": 3,
@@ -175,8 +175,8 @@
       "planche": 3,
       "t1": "ff",
       "t2": "aa",
-      "score1": "",
-      "score2": ""
+      "score1": "13",
+      "score2": "0"
     },
     {
       "round": 3,
