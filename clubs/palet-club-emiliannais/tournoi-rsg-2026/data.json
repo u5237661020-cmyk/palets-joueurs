@@ -11,11 +11,23 @@
   "finalProgress": null,
   "rulesText": "🏁 RÈGLEMENT DU TOURNOI\n\n• Chaque doublette joue les parties prévues en phase qualificative.\n• Une victoire rapporte 1 victoire au classement ; les départages se font selon le critère choisi dans la configuration.\n• Les points marqués et encaissés servent au goal-average si nécessaire.\n• En cas de phase finale, les équipes qualifiées disputent les demi-finales / finale ou finale directe selon le format retenu.\n• Si les matchs de classement sont activés, ils déterminent les places 5/6, 7/8, etc.\n• Tout score saisi et publié devient visible dans l'application joueurs.\n\nMerci de respecter le fair-play, les adversaires et les bénévoles. Bon tournoi à toutes et à tous !",
   "notificationLogo": "",
-  "updatedAt": "2026-12-23T20:27:15.756Z",
-  "version": 1798057635756,
+  "updatedAt": "2026-12-23T20:27:22.443Z",
+  "version": 1798057642443,
   "standings": [
     {
       "rank": 1,
+      "id": 2,
+      "name": "zz",
+      "wins": 1,
+      "draws": 0,
+      "losses": 0,
+      "pour": 13,
+      "contre": 11,
+      "played": 1,
+      "ga": 2
+    },
+    {
+      "rank": 2,
       "id": 5,
       "name": "tt",
       "wins": 1,
@@ -27,7 +39,19 @@
       "ga": 11
     },
     {
-      "rank": 2,
+      "rank": 3,
+      "id": 6,
+      "name": "uu",
+      "wins": 0,
+      "draws": 0,
+      "losses": 1,
+      "pour": 11,
+      "contre": 13,
+      "played": 1,
+      "ga": -2
+    },
+    {
+      "rank": 4,
       "id": 3,
       "name": "ee",
       "wins": 0,
@@ -39,7 +63,7 @@
       "ga": -11
     },
     {
-      "rank": 3,
+      "rank": 5,
       "id": 1,
       "name": "aa",
       "wins": 0,
@@ -51,33 +75,9 @@
       "ga": 0
     },
     {
-      "rank": 4,
-      "id": 2,
-      "name": "zz",
-      "wins": 0,
-      "draws": 0,
-      "losses": 0,
-      "pour": 0,
-      "contre": 0,
-      "played": 0,
-      "ga": 0
-    },
-    {
-      "rank": 5,
+      "rank": 6,
       "id": 4,
       "name": "rr",
-      "wins": 0,
-      "draws": 0,
-      "losses": 0,
-      "pour": 0,
-      "contre": 0,
-      "played": 0,
-      "ga": 0
-    },
-    {
-      "rank": 6,
-      "id": 6,
-      "name": "uu",
       "wins": 0,
       "draws": 0,
       "losses": 0,
@@ -103,8 +103,8 @@
       "planche": 2,
       "t1": "zz",
       "t2": "uu",
-      "score1": "",
-      "score2": ""
+      "score1": "13",
+      "score2": "11"
     },
     {
       "round": 1,
@@ -133,8 +133,8 @@
       "planche": 2,
       "t1": "zz",
       "t2": "uu",
-      "score1": "",
-      "score2": ""
+      "score1": "13",
+      "score2": "11"
     },
     {
       "round": 1,
