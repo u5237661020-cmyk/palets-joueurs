@@ -1,176 +1,20 @@
 {
   "tournoi": "Tournoi de Palets",
   "date": "",
-  "round": 2,
-  "totalRounds": 3,
+  "round": 1,
+  "totalRounds": 7,
   "phase": "qualifying",
-  "phaseLabel": "Partie 2",
+  "phaseLabel": "Partie 1",
   "finalComplete": false,
   "headerRoundLabel": "PARTIE",
-  "headerRoundValue": "2/4",
+  "headerRoundValue": "1/8",
   "finalProgress": null,
   "rulesText": "🏁 RÈGLEMENT DU TOURNOI\n\n• Chaque doublette joue les parties prévues en phase qualificative.\n• Une victoire rapporte 1 victoire au classement ; les départages se font selon le critère choisi dans la configuration.\n• Les points marqués et encaissés servent au goal-average si nécessaire.\n• En cas de phase finale, les équipes qualifiées disputent les demi-finales / finale ou finale directe selon le format retenu.\n• Si les matchs de classement sont activés, ils déterminent les places 5/6, 7/8, etc.\n• Tout score saisi et publié devient visible dans l'application joueurs.\n\nMerci de respecter le fair-play, les adversaires et les bénévoles. Bon tournoi à toutes et à tous !",
   "notificationLogo": "",
-  "updatedAt": "2026-12-23T20:28:39.303Z",
-  "version": 1798057719303,
-  "standings": [
-    {
-      "rank": 1,
-      "id": 5,
-      "name": "tt",
-      "wins": 1,
-      "draws": 0,
-      "losses": 0,
-      "pour": 13,
-      "contre": 2,
-      "played": 1,
-      "ga": 11
-    },
-    {
-      "rank": 2,
-      "id": 4,
-      "name": "rr",
-      "wins": 1,
-      "draws": 0,
-      "losses": 0,
-      "pour": 13,
-      "contre": 9,
-      "played": 1,
-      "ga": 4
-    },
-    {
-      "rank": 3,
-      "id": 2,
-      "name": "zz",
-      "wins": 1,
-      "draws": 0,
-      "losses": 0,
-      "pour": 13,
-      "contre": 11,
-      "played": 1,
-      "ga": 2
-    },
-    {
-      "rank": 4,
-      "id": 6,
-      "name": "uu",
-      "wins": 0,
-      "draws": 0,
-      "losses": 1,
-      "pour": 11,
-      "contre": 13,
-      "played": 1,
-      "ga": -2
-    },
-    {
-      "rank": 5,
-      "id": 1,
-      "name": "aa",
-      "wins": 0,
-      "draws": 0,
-      "losses": 1,
-      "pour": 9,
-      "contre": 13,
-      "played": 1,
-      "ga": -4
-    },
-    {
-      "rank": 6,
-      "id": 3,
-      "name": "ee",
-      "wins": 0,
-      "draws": 0,
-      "losses": 1,
-      "pour": 2,
-      "contre": 13,
-      "played": 1,
-      "ga": -11
-    }
-  ],
-  "currentMatches": [
-    {
-      "round": 2,
-      "roundLabel": "Partie 2",
-      "planche": 1,
-      "t1": "tt",
-      "t2": "rr",
-      "score1": "",
-      "score2": ""
-    },
-    {
-      "round": 2,
-      "roundLabel": "Partie 2",
-      "planche": 2,
-      "t1": "zz",
-      "t2": "uu",
-      "score1": "",
-      "score2": ""
-    },
-    {
-      "round": 2,
-      "roundLabel": "Partie 2",
-      "planche": 3,
-      "t1": "aa",
-      "t2": "ee",
-      "score1": "",
-      "score2": ""
-    }
-  ],
+  "updatedAt": "2026-12-23T20:30:27.637Z",
+  "version": 1798057827637,
+  "standings": [],
+  "currentMatches": [],
   "nextMatches": [],
-  "history": [
-    {
-      "round": 2,
-      "roundLabel": "Partie 2",
-      "planche": 1,
-      "t1": "tt",
-      "t2": "rr",
-      "score1": "",
-      "score2": ""
-    },
-    {
-      "round": 2,
-      "roundLabel": "Partie 2",
-      "planche": 2,
-      "t1": "zz",
-      "t2": "uu",
-      "score1": "",
-      "score2": ""
-    },
-    {
-      "round": 2,
-      "roundLabel": "Partie 2",
-      "planche": 3,
-      "t1": "aa",
-      "t2": "ee",
-      "score1": "",
-      "score2": ""
-    },
-    {
-      "round": 1,
-      "roundLabel": "Partie 1",
-      "planche": 1,
-      "t1": "tt",
-      "t2": "ee",
-      "score1": "13",
-      "score2": "2"
-    },
-    {
-      "round": 1,
-      "roundLabel": "Partie 1",
-      "planche": 2,
-      "t1": "zz",
-      "t2": "uu",
-      "score1": "13",
-      "score2": "11"
-    },
-    {
-      "round": 1,
-      "roundLabel": "Partie 1",
-      "planche": 3,
-      "t1": "rr",
-      "t2": "aa",
-      "score1": "13",
-      "score2": "9"
-    }
-  ]
+  "history": []
 }
