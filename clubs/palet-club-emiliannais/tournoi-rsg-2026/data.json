@@ -11,8 +11,8 @@
   "finalProgress": null,
   "rulesText": "🏁 RÈGLEMENT DU TOURNOI\n\n• Chaque doublette joue les parties prévues en phase qualificative.\n• Une victoire rapporte 1 victoire au classement ; les départages se font selon le critère choisi dans la configuration.\n• Les points marqués et encaissés servent au goal-average si nécessaire.\n• En cas de phase finale, les équipes qualifiées disputent les demi-finales / finale ou finale directe selon le format retenu.\n• Si les matchs de classement sont activés, ils déterminent les places 5/6, 7/8, etc.\n• Tout score saisi et publié devient visible dans l'application joueurs.\n\nMerci de respecter le fair-play, les adversaires et les bénévoles. Bon tournoi à toutes et à tous !",
   "notificationLogo": "",
-  "updatedAt": "2026-12-27T14:51:20.306Z",
-  "version": 1798383080306,
+  "updatedAt": "2026-12-27T14:51:23.089Z",
+  "version": 1798383083089,
   "standings": [
     {
       "rank": 1,
@@ -28,6 +28,18 @@
     },
     {
       "rank": 2,
+      "id": 4,
+      "name": "pp",
+      "wins": 1,
+      "draws": 0,
+      "losses": 1,
+      "pour": 15,
+      "contre": 13,
+      "played": 2,
+      "ga": 2
+    },
+    {
+      "rank": 3,
       "id": 1,
       "name": "tt",
       "wins": 1,
@@ -39,28 +51,16 @@
       "ga": 0
     },
     {
-      "rank": 3,
-      "id": 4,
-      "name": "pp",
-      "wins": 0,
-      "draws": 1,
-      "losses": 1,
-      "pour": 15,
-      "contre": 26,
-      "played": 2,
-      "ga": -11
-    },
-    {
       "rank": 4,
       "id": 3,
       "name": "zz",
       "wins": 0,
-      "draws": 1,
-      "losses": 1,
-      "pour": 14,
+      "draws": 0,
+      "losses": 2,
+      "pour": 1,
       "contre": 26,
       "played": 2,
-      "ga": -12
+      "ga": -25
     }
   ],
   "currentMatches": [],
@@ -82,7 +82,7 @@
       "t1": "pp",
       "t2": "zz",
       "score1": "13",
-      "score2": "13"
+      "score2": "0"
     },
     {
       "round": 1,
