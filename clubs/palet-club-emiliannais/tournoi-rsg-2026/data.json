@@ -11,11 +11,23 @@
   "finalProgress": null,
   "rulesText": "🏁 RÈGLEMENT DU TOURNOI\n\n• Chaque doublette joue les parties prévues en phase qualificative.\n• Une victoire rapporte 1 victoire au classement ; les départages se font selon le critère choisi dans la configuration.\n• Les points marqués et encaissés servent au goal-average si nécessaire.\n• En cas de phase finale, les équipes qualifiées disputent les demi-finales / finale ou finale directe selon le format retenu.\n• Si les matchs de classement sont activés, ils déterminent les places 5/6, 7/8, etc.\n• Tout score saisi et publié devient visible dans l'application joueurs.\n\nMerci de respecter le fair-play, les adversaires et les bénévoles. Bon tournoi à toutes et à tous !",
   "notificationLogo": "",
-  "updatedAt": "2026-12-29T18:39:57.206Z",
-  "version": 1798569597206,
+  "updatedAt": "2026-12-29T19:03:02.560Z",
+  "version": 1798570982560,
   "standings": [
     {
       "rank": 1,
+      "id": 8,
+      "name": "jp",
+      "wins": 2,
+      "draws": 0,
+      "losses": 0,
+      "pour": 26,
+      "contre": 13,
+      "played": 2,
+      "ga": 13
+    },
+    {
+      "rank": 2,
       "id": 1,
       "name": "vv",
       "wins": 1,
@@ -27,7 +39,7 @@
       "ga": 9
     },
     {
-      "rank": 2,
+      "rank": 3,
       "id": 7,
       "name": "alex",
       "wins": 1,
@@ -39,28 +51,16 @@
       "ga": 6
     },
     {
-      "rank": 3,
-      "id": 8,
-      "name": "jp",
-      "wins": 1,
-      "draws": 0,
-      "losses": 0,
-      "pour": 13,
-      "contre": 9,
-      "played": 1,
-      "ga": 4
-    },
-    {
       "rank": 4,
       "id": 5,
       "name": "jc",
       "wins": 1,
       "draws": 0,
-      "losses": 0,
-      "pour": 13,
-      "contre": 12,
-      "played": 1,
-      "ga": 1
+      "losses": 1,
+      "pour": 17,
+      "contre": 25,
+      "played": 2,
+      "ga": -8
     },
     {
       "rank": 5,
@@ -127,8 +127,8 @@
       "planche": 2,
       "t1": "jp",
       "t2": "jc",
-      "score1": "",
-      "score2": ""
+      "score1": "13",
+      "score2": "4"
     },
     {
       "round": 2,
@@ -166,8 +166,8 @@
       "planche": 2,
       "t1": "jp",
       "t2": "jc",
-      "score1": "",
-      "score2": ""
+      "score1": "13",
+      "score2": "4"
     },
     {
       "round": 2,
