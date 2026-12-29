@@ -11,8 +11,8 @@
   "finalProgress": null,
   "rulesText": "🏁 RÈGLEMENT DU TOURNOI\n\n• Chaque doublette joue les parties prévues en phase qualificative.\n• Une victoire rapporte 1 victoire au classement ; les départages se font selon le critère choisi dans la configuration.\n• Les points marqués et encaissés servent au goal-average si nécessaire.\n• En cas de phase finale, les équipes qualifiées disputent les demi-finales / finale ou finale directe selon le format retenu.\n• Si les matchs de classement sont activés, ils déterminent les places 5/6, 7/8, etc.\n• Tout score saisi et publié devient visible dans l'application joueurs.\n\nMerci de respecter le fair-play, les adversaires et les bénévoles. Bon tournoi à toutes et à tous !",
   "notificationLogo": "",
-  "updatedAt": "2026-12-29T18:34:45.721Z",
-  "version": 1798569285721,
+  "updatedAt": "2026-12-29T18:39:53.197Z",
+  "version": 1798569593197,
   "standings": [
     {
       "rank": 1,
@@ -52,27 +52,27 @@
     },
     {
       "rank": 4,
+      "id": 5,
+      "name": "jc",
+      "wins": 1,
+      "draws": 0,
+      "losses": 0,
+      "pour": 13,
+      "contre": 12,
+      "played": 1,
+      "ga": 1
+    },
+    {
+      "rank": 5,
       "id": 2,
       "name": "mathis",
       "wins": 0,
       "draws": 0,
-      "losses": 0,
-      "pour": 0,
-      "contre": 0,
-      "played": 0,
-      "ga": 0
-    },
-    {
-      "rank": 5,
-      "id": 5,
-      "name": "jc",
-      "wins": 0,
-      "draws": 0,
-      "losses": 0,
-      "pour": 0,
-      "contre": 0,
-      "played": 0,
-      "ga": 0
+      "losses": 1,
+      "pour": 12,
+      "contre": 13,
+      "played": 1,
+      "ga": -1
     },
     {
       "rank": 6,
@@ -118,8 +118,8 @@
       "planche": 1,
       "t1": "mathis",
       "t2": "jc",
-      "score1": "",
-      "score2": ""
+      "score1": "12",
+      "score2": "13"
     },
     {
       "round": 1,
@@ -157,8 +157,8 @@
       "planche": 1,
       "t1": "mathis",
       "t2": "jc",
-      "score1": "",
-      "score2": ""
+      "score1": "12",
+      "score2": "13"
     },
     {
       "round": 1,
