@@ -11,11 +11,23 @@
   "finalProgress": null,
   "rulesText": "🏁 RÈGLEMENT DU TOURNOI\n\n• Chaque doublette joue les parties prévues en phase qualificative.\n• Une victoire rapporte 1 victoire au classement ; les départages se font selon le critère choisi dans la configuration.\n• Les points marqués et encaissés servent au goal-average si nécessaire.\n• En cas de phase finale, les équipes qualifiées disputent les demi-finales / finale ou finale directe selon le format retenu.\n• Si les matchs de classement sont activés, ils déterminent les places 5/6, 7/8, etc.\n• Tout score saisi et publié devient visible dans l'application joueurs.\n\nMerci de respecter le fair-play, les adversaires et les bénévoles. Bon tournoi à toutes et à tous !",
   "notificationLogo": "",
-  "updatedAt": "2026-12-29T18:11:33.955Z",
-  "version": 1798567893955,
+  "updatedAt": "2026-12-29T18:34:08.489Z",
+  "version": 1798569248489,
   "standings": [
     {
       "rank": 1,
+      "id": 8,
+      "name": "jp",
+      "wins": 1,
+      "draws": 0,
+      "losses": 0,
+      "pour": 13,
+      "contre": 9,
+      "played": 1,
+      "ga": 4
+    },
+    {
+      "rank": 2,
       "id": 1,
       "name": "vv",
       "wins": 0,
@@ -27,7 +39,7 @@
       "ga": 0
     },
     {
-      "rank": 2,
+      "rank": 3,
       "id": 2,
       "name": "mathis",
       "wins": 0,
@@ -39,7 +51,7 @@
       "ga": 0
     },
     {
-      "rank": 3,
+      "rank": 4,
       "id": 3,
       "name": "lolo",
       "wins": 0,
@@ -51,7 +63,7 @@
       "ga": 0
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": 4,
       "name": "romamain",
       "wins": 0,
@@ -63,21 +75,9 @@
       "ga": 0
     },
     {
-      "rank": 5,
+      "rank": 6,
       "id": 5,
       "name": "jc",
-      "wins": 0,
-      "draws": 0,
-      "losses": 0,
-      "pour": 0,
-      "contre": 0,
-      "played": 0,
-      "ga": 0
-    },
-    {
-      "rank": 6,
-      "id": 6,
-      "name": "nico",
       "wins": 0,
       "draws": 0,
       "losses": 0,
@@ -100,15 +100,15 @@
     },
     {
       "rank": 8,
-      "id": 8,
-      "name": "jp",
+      "id": 6,
+      "name": "nico",
       "wins": 0,
       "draws": 0,
-      "losses": 0,
-      "pour": 0,
-      "contre": 0,
-      "played": 0,
-      "ga": 0
+      "losses": 1,
+      "pour": 9,
+      "contre": 13,
+      "played": 1,
+      "ga": -4
     }
   ],
   "currentMatches": [
@@ -127,8 +127,8 @@
       "planche": 2,
       "t1": "nico",
       "t2": "jp",
-      "score1": "",
-      "score2": ""
+      "score1": "9",
+      "score2": "13"
     },
     {
       "round": 1,
@@ -166,8 +166,8 @@
       "planche": 2,
       "t1": "nico",
       "t2": "jp",
-      "score1": "",
-      "score2": ""
+      "score1": "9",
+      "score2": "13"
     },
     {
       "round": 1,
