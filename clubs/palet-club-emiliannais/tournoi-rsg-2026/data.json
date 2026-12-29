@@ -16,32 +16,32 @@
   },
   "rulesText": "🏁 RÈGLEMENT DU TOURNOI\n\n• Chaque doublette joue les parties prévues en phase qualificative.\n• Une victoire rapporte 1 victoire au classement ; les départages se font selon le critère choisi dans la configuration.\n• Les points marqués et encaissés servent au goal-average si nécessaire.\n• En cas de phase finale, les équipes qualifiées disputent les demi-finales / finale ou finale directe selon le format retenu.\n• Si les matchs de classement sont activés, ils déterminent les places 5/6, 7/8, etc.\n• Tout score saisi et publié devient visible dans l'application joueurs.\n\nMerci de respecter le fair-play, les adversaires et les bénévoles. Bon tournoi à toutes et à tous !",
   "notificationLogo": "",
-  "updatedAt": "2026-12-29T20:43:07.532Z",
-  "version": 1798576987532,
+  "updatedAt": "2026-12-29T20:43:17.568Z",
+  "version": 1798576997568,
   "standings": [
     {
       "rank": 1,
-      "id": 8,
-      "name": "jp",
-      "wins": 5,
+      "id": 1,
+      "name": "vv",
+      "wins": 4,
       "draws": 0,
-      "losses": 0,
-      "pour": 65,
-      "contre": 21,
+      "losses": 1,
+      "pour": 59,
+      "contre": 44,
       "played": 5,
-      "ga": 44
+      "ga": 15
     },
     {
       "rank": 2,
-      "id": 1,
-      "name": "vv",
-      "wins": 3,
+      "id": 8,
+      "name": "jp",
+      "wins": 4,
       "draws": 0,
-      "losses": 2,
-      "pour": 43,
-      "contre": 44,
+      "losses": 1,
+      "pour": 65,
+      "contre": 37,
       "played": 5,
-      "ga": -1
+      "ga": 28
     },
     {
       "rank": 3,
@@ -162,7 +162,7 @@
       "t1": "jp",
       "t2": "vv",
       "score1": "13",
-      "score2": "1"
+      "score2": "17"
     },
     {
       "round": 4,
