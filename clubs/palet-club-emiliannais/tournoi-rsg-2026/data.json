@@ -4,20 +4,20 @@
   "round": 4,
   "totalRounds": 4,
   "phase": "final",
-  "phaseLabel": "Phase finale · PETITE FINALE",
+  "phaseLabel": "Phase finale · 5ème/6ème PLACE",
   "finalComplete": false,
   "headerRoundLabel": "PARTIE",
   "headerRoundValue": "5/5",
   "finalProgress": {
-    "done": 1,
+    "done": 2,
     "total": 4,
-    "current": 2,
-    "currentLabel": "PETITE FINALE"
+    "current": 3,
+    "currentLabel": "5ème/6ème PLACE"
   },
   "rulesText": "🏁 RÈGLEMENT DU TOURNOI\n\n• Chaque doublette joue les parties prévues en phase qualificative.\n• Une victoire rapporte 1 victoire au classement ; les départages se font selon le critère choisi dans la configuration.\n• Les points marqués et encaissés servent au goal-average si nécessaire.\n• En cas de phase finale, les équipes qualifiées disputent les demi-finales / finale ou finale directe selon le format retenu.\n• Si les matchs de classement sont activés, ils déterminent les places 5/6, 7/8, etc.\n• Tout score saisi et publié devient visible dans l'application joueurs.\n\nMerci de respecter le fair-play, les adversaires et les bénévoles. Bon tournoi à toutes et à tous !",
   "notificationLogo": "",
-  "updatedAt": "2026-12-29T20:43:27.915Z",
-  "version": 1798577007915,
+  "updatedAt": "2026-12-29T20:43:49.968Z",
+  "version": 1798577029968,
   "standings": [
     {
       "rank": 1,
@@ -47,13 +47,13 @@
       "rank": 3,
       "id": 5,
       "name": "jc",
-      "wins": 3,
+      "wins": 4,
       "draws": 0,
       "losses": 1,
-      "pour": 43,
-      "contre": 38,
-      "played": 4,
-      "ga": 5
+      "pour": 56,
+      "contre": 48,
+      "played": 5,
+      "ga": 8
     },
     {
       "rank": 4,
@@ -61,11 +61,11 @@
       "name": "nico",
       "wins": 2,
       "draws": 0,
-      "losses": 2,
-      "pour": 44,
-      "contre": 45,
-      "played": 4,
-      "ga": -1
+      "losses": 3,
+      "pour": 54,
+      "contre": 58,
+      "played": 5,
+      "ga": -4
     },
     {
       "rank": 5,
@@ -119,17 +119,6 @@
   "currentMatches": [
     {
       "round": "finale",
-      "roundLabel": "PETITE FINALE",
-      "planche": "PETITE FINALE",
-      "matchId": "petite",
-      "isFinal": true,
-      "t1": "jc",
-      "t2": "nico",
-      "score1": "",
-      "score2": ""
-    },
-    {
-      "round": "finale",
       "roundLabel": "5ème/6ème PLACE",
       "planche": "5ème/6ème PLACE",
       "matchId": "classif_5",
@@ -163,6 +152,17 @@
       "t2": "vv",
       "score1": "13",
       "score2": "7"
+    },
+    {
+      "round": "finale",
+      "roundLabel": "PETITE FINALE",
+      "planche": "PETITE FINALE",
+      "matchId": "petite",
+      "isFinal": true,
+      "t1": "jc",
+      "t2": "nico",
+      "score1": "13",
+      "score2": "10"
     },
     {
       "round": 4,
