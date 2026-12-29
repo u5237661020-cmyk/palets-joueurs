@@ -3,16 +3,21 @@
   "date": "",
   "round": 4,
   "totalRounds": 4,
-  "phase": "qualifying",
-  "phaseLabel": "Partie 4",
+  "phase": "final",
+  "phaseLabel": "Phase finale · FINALE",
   "finalComplete": false,
   "headerRoundLabel": "PARTIE",
-  "headerRoundValue": "4/5",
-  "finalProgress": null,
+  "headerRoundValue": "5/5",
+  "finalProgress": {
+    "done": 0,
+    "total": 4,
+    "current": 1,
+    "currentLabel": "FINALE"
+  },
   "rulesText": "🏁 RÈGLEMENT DU TOURNOI\n\n• Chaque doublette joue les parties prévues en phase qualificative.\n• Une victoire rapporte 1 victoire au classement ; les départages se font selon le critère choisi dans la configuration.\n• Les points marqués et encaissés servent au goal-average si nécessaire.\n• En cas de phase finale, les équipes qualifiées disputent les demi-finales / finale ou finale directe selon le format retenu.\n• Si les matchs de classement sont activés, ils déterminent les places 5/6, 7/8, etc.\n• Tout score saisi et publié devient visible dans l'application joueurs.\n\nMerci de respecter le fair-play, les adversaires et les bénévoles. Bon tournoi à toutes et à tous !",
   "notificationLogo": "",
-  "updatedAt": "2026-12-29T20:07:20.959Z",
-  "version": 1798574840959,
+  "updatedAt": "2026-12-29T20:10:43.514Z",
+  "version": 1798575043514,
   "standings": [
     {
       "rank": 1,
@@ -76,6 +81,18 @@
     },
     {
       "rank": 6,
+      "id": 2,
+      "name": "mathis",
+      "wins": 1,
+      "draws": 0,
+      "losses": 3,
+      "pour": 45,
+      "contre": 41,
+      "played": 4,
+      "ga": 4
+    },
+    {
+      "rank": 7,
       "id": 4,
       "name": "romamain",
       "wins": 1,
@@ -87,63 +104,59 @@
       "ga": -17
     },
     {
-      "rank": 7,
-      "id": 2,
-      "name": "mathis",
-      "wins": 0,
-      "draws": 0,
-      "losses": 3,
-      "pour": 32,
-      "contre": 39,
-      "played": 3,
-      "ga": -7
-    },
-    {
       "rank": 8,
       "id": 3,
       "name": "lolo",
       "wins": 0,
       "draws": 0,
-      "losses": 3,
-      "pour": 17,
-      "contre": 39,
-      "played": 3,
-      "ga": -22
+      "losses": 4,
+      "pour": 19,
+      "contre": 52,
+      "played": 4,
+      "ga": -33
     }
   ],
   "currentMatches": [
     {
-      "round": 4,
-      "roundLabel": "Partie 4",
-      "planche": 1,
+      "round": "finale",
+      "roundLabel": "FINALE",
+      "planche": "FINALE",
+      "matchId": "finale",
+      "isFinal": true,
       "t1": "jp",
-      "t2": "alex",
-      "score1": "13",
-      "score2": "4"
+      "t2": "vv",
+      "score1": "",
+      "score2": ""
     },
     {
-      "round": 4,
-      "roundLabel": "Partie 4",
-      "planche": 2,
-      "t1": "vv",
-      "t2": "nico",
-      "score1": "13",
-      "score2": "9"
-    },
-    {
-      "round": 4,
-      "roundLabel": "Partie 4",
-      "planche": 3,
+      "round": "finale",
+      "roundLabel": "PETITE FINALE",
+      "planche": "PETITE FINALE",
+      "matchId": "petite",
+      "isFinal": true,
       "t1": "jc",
-      "t2": "romamain",
-      "score1": "13",
-      "score2": "4"
+      "t2": "nico",
+      "score1": "",
+      "score2": ""
     },
     {
-      "round": 4,
-      "roundLabel": "Partie 4",
-      "planche": 4,
-      "t1": "mathis",
+      "round": "finale",
+      "roundLabel": "5ème/6ème PLACE",
+      "planche": "5ème/6ème PLACE",
+      "matchId": "classif_5",
+      "isFinal": true,
+      "t1": "alex",
+      "t2": "mathis",
+      "score1": "",
+      "score2": ""
+    },
+    {
+      "round": "finale",
+      "roundLabel": "7ème/8ème PLACE",
+      "planche": "7ème/8ème PLACE",
+      "matchId": "classif_7",
+      "isFinal": true,
+      "t1": "romamain",
       "t2": "lolo",
       "score1": "",
       "score2": ""
@@ -184,8 +197,8 @@
       "planche": 4,
       "t1": "mathis",
       "t2": "lolo",
-      "score1": "",
-      "score2": ""
+      "score1": "13",
+      "score2": "2"
     },
     {
       "round": 3,
