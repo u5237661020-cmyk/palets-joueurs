@@ -4,32 +4,32 @@
   "round": 4,
   "totalRounds": 4,
   "phase": "final",
-  "phaseLabel": "Phase finale · FINALE",
+  "phaseLabel": "Phase finale · PETITE FINALE",
   "finalComplete": false,
   "headerRoundLabel": "PARTIE",
   "headerRoundValue": "5/5",
   "finalProgress": {
-    "done": 0,
+    "done": 1,
     "total": 4,
-    "current": 1,
-    "currentLabel": "FINALE"
+    "current": 2,
+    "currentLabel": "PETITE FINALE"
   },
   "rulesText": "🏁 RÈGLEMENT DU TOURNOI\n\n• Chaque doublette joue les parties prévues en phase qualificative.\n• Une victoire rapporte 1 victoire au classement ; les départages se font selon le critère choisi dans la configuration.\n• Les points marqués et encaissés servent au goal-average si nécessaire.\n• En cas de phase finale, les équipes qualifiées disputent les demi-finales / finale ou finale directe selon le format retenu.\n• Si les matchs de classement sont activés, ils déterminent les places 5/6, 7/8, etc.\n• Tout score saisi et publié devient visible dans l'application joueurs.\n\nMerci de respecter le fair-play, les adversaires et les bénévoles. Bon tournoi à toutes et à tous !",
   "notificationLogo": "",
-  "updatedAt": "2026-12-29T20:10:43.514Z",
-  "version": 1798575043514,
+  "updatedAt": "2026-12-29T20:43:07.532Z",
+  "version": 1798576987532,
   "standings": [
     {
       "rank": 1,
       "id": 8,
       "name": "jp",
-      "wins": 4,
+      "wins": 5,
       "draws": 0,
       "losses": 0,
-      "pour": 52,
-      "contre": 20,
-      "played": 4,
-      "ga": 32
+      "pour": 65,
+      "contre": 21,
+      "played": 5,
+      "ga": 44
     },
     {
       "rank": 2,
@@ -37,11 +37,11 @@
       "name": "vv",
       "wins": 3,
       "draws": 0,
-      "losses": 1,
-      "pour": 42,
-      "contre": 31,
-      "played": 4,
-      "ga": 11
+      "losses": 2,
+      "pour": 43,
+      "contre": 44,
+      "played": 5,
+      "ga": -1
     },
     {
       "rank": 3,
@@ -119,17 +119,6 @@
   "currentMatches": [
     {
       "round": "finale",
-      "roundLabel": "FINALE",
-      "planche": "FINALE",
-      "matchId": "finale",
-      "isFinal": true,
-      "t1": "jp",
-      "t2": "vv",
-      "score1": "",
-      "score2": ""
-    },
-    {
-      "round": "finale",
       "roundLabel": "PETITE FINALE",
       "planche": "PETITE FINALE",
       "matchId": "petite",
@@ -164,6 +153,17 @@
   ],
   "nextMatches": [],
   "history": [
+    {
+      "round": "finale",
+      "roundLabel": "FINALE",
+      "planche": "FINALE",
+      "matchId": "finale",
+      "isFinal": true,
+      "t1": "jp",
+      "t2": "vv",
+      "score1": "13",
+      "score2": "1"
+    },
     {
       "round": 4,
       "roundLabel": "Partie 4",
