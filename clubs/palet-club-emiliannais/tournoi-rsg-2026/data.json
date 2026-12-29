@@ -11,8 +11,8 @@
   "finalProgress": null,
   "rulesText": "🏁 RÈGLEMENT DU TOURNOI\n\n• Chaque doublette joue les parties prévues en phase qualificative.\n• Une victoire rapporte 1 victoire au classement ; les départages se font selon le critère choisi dans la configuration.\n• Les points marqués et encaissés servent au goal-average si nécessaire.\n• En cas de phase finale, les équipes qualifiées disputent les demi-finales / finale ou finale directe selon le format retenu.\n• Si les matchs de classement sont activés, ils déterminent les places 5/6, 7/8, etc.\n• Tout score saisi et publié devient visible dans l'application joueurs.\n\nMerci de respecter le fair-play, les adversaires et les bénévoles. Bon tournoi à toutes et à tous !",
   "notificationLogo": "",
-  "updatedAt": "2026-12-29T19:33:58.403Z",
-  "version": 1798572838403,
+  "updatedAt": "2026-12-29T19:34:10.369Z",
+  "version": 1798572850369,
   "standings": [
     {
       "rank": 1,
@@ -40,6 +40,18 @@
     },
     {
       "rank": 3,
+      "id": 6,
+      "name": "nico",
+      "wins": 2,
+      "draws": 0,
+      "losses": 1,
+      "pour": 35,
+      "contre": 32,
+      "played": 3,
+      "ga": 3
+    },
+    {
+      "rank": 4,
       "id": 5,
       "name": "jc",
       "wins": 2,
@@ -51,7 +63,7 @@
       "ga": -4
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": 4,
       "name": "romamain",
       "wins": 1,
@@ -61,18 +73,6 @@
       "contre": 18,
       "played": 2,
       "ga": 2
-    },
-    {
-      "rank": 5,
-      "id": 6,
-      "name": "nico",
-      "wins": 1,
-      "draws": 0,
-      "losses": 1,
-      "pour": 22,
-      "contre": 24,
-      "played": 2,
-      "ga": -2
     },
     {
       "rank": 6,
@@ -104,11 +104,11 @@
       "name": "lolo",
       "wins": 0,
       "draws": 0,
-      "losses": 2,
-      "pour": 9,
-      "contre": 26,
-      "played": 2,
-      "ga": -17
+      "losses": 3,
+      "pour": 17,
+      "contre": 39,
+      "played": 3,
+      "ga": -22
     }
   ],
   "currentMatches": [
@@ -145,8 +145,8 @@
       "planche": 4,
       "t1": "nico",
       "t2": "lolo",
-      "score1": "",
-      "score2": ""
+      "score1": "13",
+      "score2": "8"
     }
   ],
   "nextMatches": [],
@@ -184,8 +184,8 @@
       "planche": 4,
       "t1": "nico",
       "t2": "lolo",
-      "score1": "",
-      "score2": ""
+      "score1": "13",
+      "score2": "8"
     },
     {
       "round": 2,
