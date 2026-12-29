@@ -11,8 +11,8 @@
   "finalProgress": null,
   "rulesText": "🏁 RÈGLEMENT DU TOURNOI\n\n• Chaque doublette joue les parties prévues en phase qualificative.\n• Une victoire rapporte 1 victoire au classement ; les départages se font selon le critère choisi dans la configuration.\n• Les points marqués et encaissés servent au goal-average si nécessaire.\n• En cas de phase finale, les équipes qualifiées disputent les demi-finales / finale ou finale directe selon le format retenu.\n• Si les matchs de classement sont activés, ils déterminent les places 5/6, 7/8, etc.\n• Tout score saisi et publié devient visible dans l'application joueurs.\n\nMerci de respecter le fair-play, les adversaires et les bénévoles. Bon tournoi à toutes et à tous !",
   "notificationLogo": "",
-  "updatedAt": "2026-12-29T15:58:33.158Z",
-  "version": 1798559913158,
+  "updatedAt": "2026-12-29T15:58:38.845Z",
+  "version": 1798559918845,
   "standings": [
     {
       "rank": 1,
@@ -28,6 +28,18 @@
     },
     {
       "rank": 2,
+      "id": 1,
+      "name": "vv",
+      "wins": 1,
+      "draws": 1,
+      "losses": 0,
+      "pour": 26,
+      "contre": 20,
+      "played": 2,
+      "ga": 6
+    },
+    {
+      "rank": 3,
       "id": 2,
       "name": "tt",
       "wins": 1,
@@ -39,28 +51,16 @@
       "ga": -3
     },
     {
-      "rank": 3,
-      "id": 1,
-      "name": "vv",
-      "wins": 0,
-      "draws": 1,
-      "losses": 0,
-      "pour": 13,
-      "contre": 13,
-      "played": 1,
-      "ga": 0
-    },
-    {
       "rank": 4,
       "id": 6,
       "name": "gg",
       "wins": 0,
       "draws": 1,
-      "losses": 0,
-      "pour": 13,
-      "contre": 13,
-      "played": 1,
-      "ga": 0
+      "losses": 1,
+      "pour": 20,
+      "contre": 26,
+      "played": 2,
+      "ga": -6
     },
     {
       "rank": 5,
@@ -103,8 +103,8 @@
       "planche": 2,
       "t1": "vv",
       "t2": "gg",
-      "score1": "",
-      "score2": ""
+      "score1": "13",
+      "score2": "7"
     },
     {
       "round": 2,
@@ -133,8 +133,8 @@
       "planche": 2,
       "t1": "vv",
       "t2": "gg",
-      "score1": "",
-      "score2": ""
+      "score1": "13",
+      "score2": "7"
     },
     {
       "round": 2,
