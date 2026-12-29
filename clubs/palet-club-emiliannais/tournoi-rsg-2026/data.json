@@ -4,20 +4,20 @@
   "round": 4,
   "totalRounds": 4,
   "phase": "final",
-  "phaseLabel": "Phase finale · 5ème/6ème PLACE",
+  "phaseLabel": "Phase finale · 7ème/8ème PLACE",
   "finalComplete": false,
   "headerRoundLabel": "PARTIE",
   "headerRoundValue": "5/5",
   "finalProgress": {
-    "done": 2,
+    "done": 3,
     "total": 4,
-    "current": 3,
-    "currentLabel": "5ème/6ème PLACE"
+    "current": 4,
+    "currentLabel": "7ème/8ème PLACE"
   },
   "rulesText": "🏁 RÈGLEMENT DU TOURNOI\n\n• Chaque doublette joue les parties prévues en phase qualificative.\n• Une victoire rapporte 1 victoire au classement ; les départages se font selon le critère choisi dans la configuration.\n• Les points marqués et encaissés servent au goal-average si nécessaire.\n• En cas de phase finale, les équipes qualifiées disputent les demi-finales / finale ou finale directe selon le format retenu.\n• Si les matchs de classement sont activés, ils déterminent les places 5/6, 7/8, etc.\n• Tout score saisi et publié devient visible dans l'application joueurs.\n\nMerci de respecter le fair-play, les adversaires et les bénévoles. Bon tournoi à toutes et à tous !",
   "notificationLogo": "",
-  "updatedAt": "2026-12-29T20:43:49.968Z",
-  "version": 1798577029968,
+  "updatedAt": "2026-12-29T20:44:06.445Z",
+  "version": 1798577046445,
   "standings": [
     {
       "rank": 1,
@@ -69,27 +69,27 @@
     },
     {
       "rank": 5,
+      "id": 2,
+      "name": "mathis",
+      "wins": 2,
+      "draws": 0,
+      "losses": 3,
+      "pour": 56,
+      "contre": 49,
+      "played": 5,
+      "ga": 7
+    },
+    {
+      "rank": 6,
       "id": 7,
       "name": "alex",
       "wins": 2,
       "draws": 0,
-      "losses": 2,
-      "pour": 35,
-      "contre": 36,
-      "played": 4,
-      "ga": -1
-    },
-    {
-      "rank": 6,
-      "id": 2,
-      "name": "mathis",
-      "wins": 1,
-      "draws": 0,
       "losses": 3,
-      "pour": 45,
-      "contre": 41,
-      "played": 4,
-      "ga": 4
+      "pour": 43,
+      "contre": 47,
+      "played": 5,
+      "ga": -4
     },
     {
       "rank": 7,
@@ -117,17 +117,6 @@
     }
   ],
   "currentMatches": [
-    {
-      "round": "finale",
-      "roundLabel": "5ème/6ème PLACE",
-      "planche": "5ème/6ème PLACE",
-      "matchId": "classif_5",
-      "isFinal": true,
-      "t1": "alex",
-      "t2": "mathis",
-      "score1": "",
-      "score2": ""
-    },
     {
       "round": "finale",
       "roundLabel": "7ème/8ème PLACE",
@@ -163,6 +152,17 @@
       "t2": "nico",
       "score1": "13",
       "score2": "10"
+    },
+    {
+      "round": "finale",
+      "roundLabel": "5ème/6ème PLACE",
+      "planche": "5ème/6ème PLACE",
+      "matchId": "classif_5",
+      "isFinal": true,
+      "t1": "alex",
+      "t2": "mathis",
+      "score1": "8",
+      "score2": "11"
     },
     {
       "round": 4,
