@@ -11,20 +11,20 @@
   "finalProgress": null,
   "rulesText": "🏁 RÈGLEMENT DU TOURNOI\n\n• Chaque doublette joue les parties prévues en phase qualificative.\n• Une victoire rapporte 1 victoire au classement ; les départages se font selon le critère choisi dans la configuration.\n• Les points marqués et encaissés servent au goal-average si nécessaire.\n• En cas de phase finale, les équipes qualifiées disputent les demi-finales / finale ou finale directe selon le format retenu.\n• Si les matchs de classement sont activés, ils déterminent les places 5/6, 7/8, etc.\n• Tout score saisi et publié devient visible dans l'application joueurs.\n\nMerci de respecter le fair-play, les adversaires et les bénévoles. Bon tournoi à toutes et à tous !",
   "notificationLogo": "",
-  "updatedAt": "2026-12-29T15:58:16.230Z",
-  "version": 1798559896230,
+  "updatedAt": "2026-12-29T15:58:33.158Z",
+  "version": 1798559913158,
   "standings": [
     {
       "rank": 1,
       "id": 4,
       "name": "aa",
-      "wins": 1,
+      "wins": 2,
       "draws": 0,
       "losses": 0,
-      "pour": 13,
-      "contre": 2,
-      "played": 1,
-      "ga": 11
+      "pour": 26,
+      "contre": 3,
+      "played": 2,
+      "ga": 23
     },
     {
       "rank": 2,
@@ -32,11 +32,11 @@
       "name": "tt",
       "wins": 1,
       "draws": 0,
-      "losses": 0,
-      "pour": 13,
-      "contre": 4,
-      "played": 1,
-      "ga": 9
+      "losses": 1,
+      "pour": 14,
+      "contre": 17,
+      "played": 2,
+      "ga": -3
     },
     {
       "rank": 3,
@@ -94,8 +94,8 @@
       "planche": 1,
       "t1": "aa",
       "t2": "tt",
-      "score1": "",
-      "score2": ""
+      "score1": "13",
+      "score2": "1"
     },
     {
       "round": 2,
@@ -124,8 +124,8 @@
       "planche": 1,
       "t1": "aa",
       "t2": "tt",
-      "score1": "",
-      "score2": ""
+      "score1": "13",
+      "score2": "1"
     },
     {
       "round": 2,
