@@ -1,18 +1,18 @@
 {
   "tournoi": "Tournoi de Palets",
   "date": "",
-  "round": 3,
+  "round": 4,
   "totalRounds": 4,
   "phase": "qualifying",
-  "phaseLabel": "Partie 3",
+  "phaseLabel": "Partie 4",
   "finalComplete": false,
   "headerRoundLabel": "PARTIE",
-  "headerRoundValue": "3/5",
+  "headerRoundValue": "4/5",
   "finalProgress": null,
   "rulesText": "🏁 RÈGLEMENT DU TOURNOI\n\n• Chaque doublette joue les parties prévues en phase qualificative.\n• Une victoire rapporte 1 victoire au classement ; les départages se font selon le critère choisi dans la configuration.\n• Les points marqués et encaissés servent au goal-average si nécessaire.\n• En cas de phase finale, les équipes qualifiées disputent les demi-finales / finale ou finale directe selon le format retenu.\n• Si les matchs de classement sont activés, ils déterminent les places 5/6, 7/8, etc.\n• Tout score saisi et publié devient visible dans l'application joueurs.\n\nMerci de respecter le fair-play, les adversaires et les bénévoles. Bon tournoi à toutes et à tous !",
   "notificationLogo": "",
-  "updatedAt": "2026-12-29T19:34:24.465Z",
-  "version": 1798572864465,
+  "updatedAt": "2026-12-29T19:34:30.640Z",
+  "version": 1798572870640,
   "standings": [
     {
       "rank": 1,
@@ -113,44 +113,80 @@
   ],
   "currentMatches": [
     {
-      "round": 3,
-      "roundLabel": "Partie 3",
+      "round": 4,
+      "roundLabel": "Partie 4",
       "planche": 1,
-      "t1": "vv",
-      "t2": "jp",
-      "score1": "3",
-      "score2": "13"
-    },
-    {
-      "round": 3,
-      "roundLabel": "Partie 3",
-      "planche": 2,
-      "t1": "romamain",
+      "t1": "jp",
       "t2": "alex",
-      "score1": "3",
-      "score2": "13"
+      "score1": "",
+      "score2": ""
     },
     {
-      "round": 3,
-      "roundLabel": "Partie 3",
+      "round": 4,
+      "roundLabel": "Partie 4",
+      "planche": 2,
+      "t1": "vv",
+      "t2": "nico",
+      "score1": "",
+      "score2": ""
+    },
+    {
+      "round": 4,
+      "roundLabel": "Partie 4",
       "planche": 3,
       "t1": "jc",
-      "t2": "mathis",
-      "score1": "13",
-      "score2": "9"
+      "t2": "romamain",
+      "score1": "",
+      "score2": ""
     },
     {
-      "round": 3,
-      "roundLabel": "Partie 3",
+      "round": 4,
+      "roundLabel": "Partie 4",
       "planche": 4,
-      "t1": "nico",
+      "t1": "mathis",
       "t2": "lolo",
-      "score1": "13",
-      "score2": "8"
+      "score1": "",
+      "score2": ""
     }
   ],
   "nextMatches": [],
   "history": [
+    {
+      "round": 4,
+      "roundLabel": "Partie 4",
+      "planche": 1,
+      "t1": "jp",
+      "t2": "alex",
+      "score1": "",
+      "score2": ""
+    },
+    {
+      "round": 4,
+      "roundLabel": "Partie 4",
+      "planche": 2,
+      "t1": "vv",
+      "t2": "nico",
+      "score1": "",
+      "score2": ""
+    },
+    {
+      "round": 4,
+      "roundLabel": "Partie 4",
+      "planche": 3,
+      "t1": "jc",
+      "t2": "romamain",
+      "score1": "",
+      "score2": ""
+    },
+    {
+      "round": 4,
+      "roundLabel": "Partie 4",
+      "planche": 4,
+      "t1": "mathis",
+      "t2": "lolo",
+      "score1": "",
+      "score2": ""
+    },
     {
       "round": 3,
       "roundLabel": "Partie 3",
