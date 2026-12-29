@@ -11,8 +11,8 @@
   "finalProgress": null,
   "rulesText": "🏁 RÈGLEMENT DU TOURNOI\n\n• Chaque doublette joue les parties prévues en phase qualificative.\n• Une victoire rapporte 1 victoire au classement ; les départages se font selon le critère choisi dans la configuration.\n• Les points marqués et encaissés servent au goal-average si nécessaire.\n• En cas de phase finale, les équipes qualifiées disputent les demi-finales / finale ou finale directe selon le format retenu.\n• Si les matchs de classement sont activés, ils déterminent les places 5/6, 7/8, etc.\n• Tout score saisi et publié devient visible dans l'application joueurs.\n\nMerci de respecter le fair-play, les adversaires et les bénévoles. Bon tournoi à toutes et à tous !",
   "notificationLogo": "",
-  "updatedAt": "2026-12-29T19:38:35.454Z",
-  "version": 1798573115454,
+  "updatedAt": "2026-12-29T20:05:22.597Z",
+  "version": 1798574722597,
   "standings": [
     {
       "rank": 1,
@@ -28,6 +28,18 @@
     },
     {
       "rank": 2,
+      "id": 5,
+      "name": "jc",
+      "wins": 3,
+      "draws": 0,
+      "losses": 1,
+      "pour": 43,
+      "contre": 38,
+      "played": 4,
+      "ga": 5
+    },
+    {
+      "rank": 3,
       "id": 7,
       "name": "alex",
       "wins": 2,
@@ -39,7 +51,7 @@
       "ga": 8
     },
     {
-      "rank": 3,
+      "rank": 4,
       "id": 1,
       "name": "vv",
       "wins": 2,
@@ -51,7 +63,7 @@
       "ga": 7
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": 6,
       "name": "nico",
       "wins": 2,
@@ -63,28 +75,16 @@
       "ga": 3
     },
     {
-      "rank": 5,
-      "id": 5,
-      "name": "jc",
-      "wins": 2,
-      "draws": 0,
-      "losses": 1,
-      "pour": 30,
-      "contre": 34,
-      "played": 3,
-      "ga": -4
-    },
-    {
       "rank": 6,
       "id": 4,
       "name": "romamain",
       "wins": 1,
       "draws": 0,
-      "losses": 2,
-      "pour": 23,
-      "contre": 31,
-      "played": 3,
-      "ga": -8
+      "losses": 3,
+      "pour": 27,
+      "contre": 44,
+      "played": 4,
+      "ga": -17
     },
     {
       "rank": 7,
@@ -136,8 +136,8 @@
       "planche": 3,
       "t1": "jc",
       "t2": "romamain",
-      "score1": "",
-      "score2": ""
+      "score1": "13",
+      "score2": "4"
     },
     {
       "round": 4,
@@ -175,8 +175,8 @@
       "planche": 3,
       "t1": "jc",
       "t2": "romamain",
-      "score1": "",
-      "score2": ""
+      "score1": "13",
+      "score2": "4"
     },
     {
       "round": 4,
