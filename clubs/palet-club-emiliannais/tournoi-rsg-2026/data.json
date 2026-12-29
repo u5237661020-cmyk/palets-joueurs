@@ -11,8 +11,8 @@
   "finalProgress": null,
   "rulesText": "🏁 RÈGLEMENT DU TOURNOI\n\n• Chaque doublette joue les parties prévues en phase qualificative.\n• Une victoire rapporte 1 victoire au classement ; les départages se font selon le critère choisi dans la configuration.\n• Les points marqués et encaissés servent au goal-average si nécessaire.\n• En cas de phase finale, les équipes qualifiées disputent les demi-finales / finale ou finale directe selon le format retenu.\n• Si les matchs de classement sont activés, ils déterminent les places 5/6, 7/8, etc.\n• Tout score saisi et publié devient visible dans l'application joueurs.\n\nMerci de respecter le fair-play, les adversaires et les bénévoles. Bon tournoi à toutes et à tous !",
   "notificationLogo": "",
-  "updatedAt": "2026-12-29T19:06:35.832Z",
-  "version": 1798571195832,
+  "updatedAt": "2026-12-29T19:06:38.807Z",
+  "version": 1798571198807,
   "standings": [
     {
       "rank": 1,
@@ -52,15 +52,15 @@
     },
     {
       "rank": 4,
-      "id": 2,
-      "name": "mathis",
+      "id": 6,
+      "name": "nico",
       "wins": 1,
       "draws": 0,
       "losses": 1,
-      "pour": 23,
-      "contre": 22,
+      "pour": 22,
+      "contre": 24,
       "played": 2,
-      "ga": 1
+      "ga": -2
     },
     {
       "rank": 5,
@@ -88,15 +88,15 @@
     },
     {
       "rank": 7,
-      "id": 6,
-      "name": "nico",
+      "id": 2,
+      "name": "mathis",
       "wins": 0,
       "draws": 0,
       "losses": 2,
-      "pour": 18,
-      "contre": 24,
+      "pour": 23,
+      "contre": 26,
       "played": 2,
-      "ga": -6
+      "ga": -3
     },
     {
       "rank": 8,
@@ -212,7 +212,7 @@
       "t1": "mathis",
       "t2": "nico",
       "score1": "11",
-      "score2": "9"
+      "score2": "13"
     },
     {
       "round": 2,
