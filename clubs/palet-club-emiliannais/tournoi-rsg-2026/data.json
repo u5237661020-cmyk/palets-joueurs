@@ -11,8 +11,8 @@
   "finalProgress": null,
   "rulesText": "🏁 RÈGLEMENT DU TOURNOI\n\n• Chaque doublette joue les parties prévues en phase qualificative.\n• Une victoire rapporte 1 victoire au classement ; les départages se font selon le critère choisi dans la configuration.\n• Les points marqués et encaissés servent au goal-average si nécessaire.\n• En cas de phase finale, les équipes qualifiées disputent les demi-finales / finale ou finale directe selon le format retenu.\n• Si les matchs de classement sont activés, ils déterminent les places 5/6, 7/8, etc.\n• Tout score saisi et publié devient visible dans l'application joueurs.\n\nMerci de respecter le fair-play, les adversaires et les bénévoles. Bon tournoi à toutes et à tous !",
   "notificationLogo": "",
-  "updatedAt": "2026-12-29T19:33:40.574Z",
-  "version": 1798572820574,
+  "updatedAt": "2026-12-29T19:33:58.403Z",
+  "version": 1798572838403,
   "standings": [
     {
       "rank": 1,
@@ -40,6 +40,18 @@
     },
     {
       "rank": 3,
+      "id": 5,
+      "name": "jc",
+      "wins": 2,
+      "draws": 0,
+      "losses": 1,
+      "pour": 30,
+      "contre": 34,
+      "played": 3,
+      "ga": -4
+    },
+    {
+      "rank": 4,
       "id": 4,
       "name": "romamain",
       "wins": 1,
@@ -51,7 +63,7 @@
       "ga": 2
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": 6,
       "name": "nico",
       "wins": 1,
@@ -63,7 +75,7 @@
       "ga": -2
     },
     {
-      "rank": 5,
+      "rank": 6,
       "id": 7,
       "name": "alex",
       "wins": 1,
@@ -75,28 +87,16 @@
       "ga": -2
     },
     {
-      "rank": 6,
-      "id": 5,
-      "name": "jc",
-      "wins": 1,
-      "draws": 0,
-      "losses": 1,
-      "pour": 17,
-      "contre": 25,
-      "played": 2,
-      "ga": -8
-    },
-    {
       "rank": 7,
       "id": 2,
       "name": "mathis",
       "wins": 0,
       "draws": 0,
-      "losses": 2,
-      "pour": 23,
-      "contre": 26,
-      "played": 2,
-      "ga": -3
+      "losses": 3,
+      "pour": 32,
+      "contre": 39,
+      "played": 3,
+      "ga": -7
     },
     {
       "rank": 8,
@@ -136,8 +136,8 @@
       "planche": 3,
       "t1": "jc",
       "t2": "mathis",
-      "score1": "",
-      "score2": ""
+      "score1": "13",
+      "score2": "9"
     },
     {
       "round": 3,
@@ -175,8 +175,8 @@
       "planche": 3,
       "t1": "jc",
       "t2": "mathis",
-      "score1": "",
-      "score2": ""
+      "score1": "13",
+      "score2": "9"
     },
     {
       "round": 3,
