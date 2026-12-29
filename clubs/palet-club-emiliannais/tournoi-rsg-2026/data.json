@@ -16,8 +16,8 @@
   },
   "rulesText": "🏁 RÈGLEMENT DU TOURNOI\n\n• Chaque doublette joue les parties prévues en phase qualificative.\n• Une victoire rapporte 1 victoire au classement ; les départages se font selon le critère choisi dans la configuration.\n• Les points marqués et encaissés servent au goal-average si nécessaire.\n• En cas de phase finale, les équipes qualifiées disputent les demi-finales / finale ou finale directe selon le format retenu.\n• Si les matchs de classement sont activés, ils déterminent les places 5/6, 7/8, etc.\n• Tout score saisi et publié devient visible dans l'application joueurs.\n\nMerci de respecter le fair-play, les adversaires et les bénévoles. Bon tournoi à toutes et à tous !",
   "notificationLogo": "",
-  "updatedAt": "2026-12-29T20:44:06.445Z",
-  "version": 1798577046445,
+  "updatedAt": "2026-12-29T20:44:12.379Z",
+  "version": 1798577052379,
   "standings": [
     {
       "rank": 1,
@@ -74,10 +74,10 @@
       "wins": 2,
       "draws": 0,
       "losses": 3,
-      "pour": 56,
+      "pour": 58,
       "contre": 49,
       "played": 5,
-      "ga": 7
+      "ga": 9
     },
     {
       "rank": 6,
@@ -87,9 +87,9 @@
       "draws": 0,
       "losses": 3,
       "pour": 43,
-      "contre": 47,
+      "contre": 49,
       "played": 5,
-      "ga": -4
+      "ga": -6
     },
     {
       "rank": 7,
@@ -162,7 +162,7 @@
       "t1": "alex",
       "t2": "mathis",
       "score1": "8",
-      "score2": "11"
+      "score2": "13"
     },
     {
       "round": 4,
